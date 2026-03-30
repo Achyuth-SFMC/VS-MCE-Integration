@@ -1,0 +1,144 @@
+{
+    "customerKey": "VS Code Template Email 001",
+    "contentType": "application/vnd.etmc.email.Message; kind=paste",
+    "assetType": {
+        "name": "htmlemail",
+        "displayName": "HTML Email"
+    },
+    "version": 1,
+    "name": "VS Code Template Email 001",
+    "owner": {
+        "email": "",
+        "name": "AgentAPICreds app user"
+    },
+    "createdDate": "2026-03-25T01:45:34.873-06:00",
+    "createdBy": {
+        "email": "",
+        "name": "AgentAPICreds app user"
+    },
+    "modifiedDate": "2026-03-27T06:40:49.817-06:00",
+    "modifiedBy": {
+        "name": "AgentAPICreds app user"
+    },
+    "memberId": 536010118,
+    "status": {
+        "name": "Draft"
+    },
+    "meta": {
+        "globalStyles": {
+            "isLocked": false,
+            "body": {
+                "max-width": "1280px",
+                "color": "#000000",
+                "font-family": "Arial",
+                "font-size": "12px",
+                "margin": "0px auto"
+            },
+            "template": {
+                "background-color": "#FFFFFF",
+                "border": "none",
+                "box-sizing": "border-box",
+                "padding": "0px",
+                "width": "100%"
+            }
+        }
+    },
+    "views": {
+        "html": {
+            "thumbnail": {},
+            "availableViews": [],
+            "slots": {
+                "col1": {
+                    "content": "<div data-type=\"block\" data-key=\"tpl1slot01\"></div>",
+                    "design": "<p style=\"font-family:arial;color:#ccc;font-size:11px;text-align:center;vertical-align:middle;font-weight:bold;padding:10px;margin:0;border:#ccc dashed 1px;\">Drop blocks or content here</p>",
+                    "availableViews": [],
+                    "blocks": {
+                        "tpl1slot01": {
+                            "assetType": {
+                                "id": 197,
+                                "name": "htmlblock"
+                            },
+                            "design": "<table cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" role=\"presentation\" style=\"min-width: 100%;\" class=\"stylingblock-content-wrapper\"><tr><td class=\"stylingblock-content-wrapper camarker-inner\"><h1>Hello from VS Code</h1><p>This email template was created automatically as a new asset.</p></td></tr></table>",
+                            "meta": {
+                                "wrapperStyles": {
+                                    "mobile": {
+                                        "visible": true
+                                    }
+                                }
+                            },
+                            "availableViews": [],
+                            "data": {
+                                "email": {
+                                    "options": {}
+                                }
+                            },
+                            "modelVersion": 2
+                        }
+                    },
+                    "data": {
+                        "email": {
+                            "options": {}
+                        }
+                    },
+                    "modelVersion": 2
+                }
+            },
+            "data": {
+                "email": {
+                    "options": {}
+                }
+            },
+            "modelVersion": 2
+        },
+        "subjectline": {
+            "contentType": "application/vnd.etmc.email.View; kind=subjectline",
+            "thumbnail": {},
+            "content": "VS code test",
+            "availableViews": [],
+            "data": {
+                "email": {
+                    "options": {}
+                }
+            },
+            "modelVersion": 2
+        },
+        "preheader": {
+            "thumbnail": {},
+            "availableViews": [],
+            "data": {
+                "email": {
+                    "options": {}
+                }
+            },
+            "modelVersion": 2
+        },
+        "text": {
+            "thumbnail": {},
+            "availableViews": [],
+            "data": {
+                "email": {
+                    "options": {
+                        "generateFrom": "html"
+                    }
+                }
+            },
+            "generateFrom": "html",
+            "modelVersion": 2
+        }
+    },
+    "availableViews": [
+        "html",
+        "subjectline",
+        "preheader",
+        "text"
+    ],
+    "data": {
+        "email": {
+            "options": {
+                "characterEncoding": "us-ascii"
+            }
+        }
+    },
+    "modelVersion": 2,
+    "r__folder_Path": "Content Builder"
+}

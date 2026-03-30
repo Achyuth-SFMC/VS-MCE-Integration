@@ -1,0 +1,19 @@
+{
+    "CreatedDate": "2026-03-05T04:55:00",
+    "ModifiedDate": "2026-03-25T06:51:00",
+    "CustomerKey": "Default",
+    "Name": "Default",
+    "Description": "Account defaults",
+    "FromName": "MC_Agent",
+    "FromAddress": "balla.swetha@cloudodyssey.co",
+    "UseDefaultRMMRules": true,
+    "AutoForwardToEmailAddress": "",
+    "AutoForwardToName": "",
+    "DirectForward": false,
+    "AutoReply": false,
+    "SenderHeaderEmailAddress": "",
+    "SenderHeaderName": "",
+    "FallbackFromAddress": "",
+    "createdBy": "Swetha Balla",
+    "modifiedBy": "AgentAPICreds app user"
+}

@@ -1,0 +1,52 @@
+{
+    "isOwner": true,
+    "isSystemDefined": true,
+    "isHidden": false,
+    "canAddProperties": false,
+    "canAddRelationships": true,
+    "canRemove": false,
+    "canChangeProperties": false,
+    "displayOrder": 6,
+    "requiredRelationships": [
+        "170296f1-8118-f111-ba70-f40343e875a8",
+        "2f0296f1-8118-f111-ba70-f40343e875a8",
+        "3e0296f1-8118-f111-ba70-f40343e875a8",
+        "bd0396f1-8118-f111-ba70-f40343e875a8",
+        "580196f1-8118-f111-ba70-f40343e875a8",
+        "f70196f1-8118-f111-ba70-f40343e875a8",
+        "cc0196f1-8118-f111-ba70-f40343e875a8",
+        "890196f1-8118-f111-ba70-f40343e875a8",
+        "4f0296f1-8118-f111-ba70-f40343e875a8",
+        "770196f1-8118-f111-ba70-f40343e875a8",
+        "9c0196f1-8118-f111-ba70-f40343e875a8",
+        "cf0196f1-8118-f111-ba70-f40343e875a8",
+        "ad0196f1-8118-f111-ba70-f40343e875a8",
+        "e60196f1-8118-f111-ba70-f40343e875a8",
+        "060296f1-8118-f111-ba70-f40343e875a8"
+    ],
+    "canModify": false,
+    "applicationKey": "com.exacttarget.Predictive Web",
+    "attributeGroupIconKey": "PredictiveIntel",
+    "attributeGroupType": "Standard",
+    "attributeCount": 106,
+    "definitionName": {
+        "value": "Predictive Intelligence Data"
+    },
+    "definitionKey": "ETPredictiveIntel",
+    "r__attributeSet_key": [
+        "PredictiveIntelContentAttribs",
+        "PredictiveIntelAbandonedCartEvents",
+        "PredictiveIntelAbandonedCartItems",
+        "PredictiveIntelProfiles",
+        "PredictiveIntelSessionEnds",
+        "EinsteinMCPredictiveScores",
+        "PredictiveIntelProductViews",
+        "PredictiveIntelProducts",
+        "PredictiveIntelProductAttribs",
+        "PredictiveIntelProductPurchases",
+        "PredictiveIntelProductSessions",
+        "PredictiveIntelContentViews",
+        "PredictiveIntelContent"
+    ],
+    "description": ""
+}

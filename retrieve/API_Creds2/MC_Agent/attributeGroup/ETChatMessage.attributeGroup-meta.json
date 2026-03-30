@@ -1,0 +1,26 @@
+{
+    "isOwner": true,
+    "isSystemDefined": true,
+    "isHidden": false,
+    "canAddProperties": true,
+    "canAddRelationships": true,
+    "canRemove": false,
+    "canChangeProperties": true,
+    "displayOrder": 1,
+    "requiredRelationships": [
+        "2f4970eb-8118-f111-ba70-f40343e875a8",
+        "2c20a804-ead3-4f1f-b744-019ded80bffc"
+    ],
+    "canModify": true,
+    "attributeGroupType": "Standard",
+    "attributeCount": 37,
+    "definitionName": {
+        "value": "Chat Message Data"
+    },
+    "definitionKey": "ETChatMessage",
+    "r__attributeSet_key": [
+        "ChatMessageSubscriptions",
+        "ChatMessageDemographics"
+    ],
+    "description": ""
+}

@@ -1,0 +1,167 @@
+{
+    "definitionKey": "EmailDemographics",
+    "relationships": [
+        {
+            "canModify": false,
+            "canRemove": false,
+            "isHidden": false,
+            "isSystemDefined": false,
+            "isGroupToSetRelationship": true,
+            "leftItem": {
+                "cardinality": "One",
+                "relationshipType": "AttributeGroup",
+                "r__attributeGroup_key": "ETEmail"
+            },
+            "leftRelationshipIDs": [
+                {
+                    "type": "int16",
+                    "value": "2"
+                }
+            ],
+            "leftRelationshipReferenceType": "CustomerData",
+            "relationshipAttributes": [
+                {
+                    "c__leftFullyQualifiedName": "Contact.Contact ID",
+                    "c__rightFullyQualifiedName": "Email Demographics.Contacts ID"
+                }
+            ],
+            "relationshipID": "374870eb-8118-f111-ba70-f40343e875a8",
+            "rightItem": {
+                "cardinality": "One",
+                "relationshipType": "AttributeSet",
+                "r__attributeSet_key": "EmailDemographics"
+            }
+        }
+    ],
+    "valueDefinitions": [
+        {
+            "dataSourceID": 2,
+            "dataType": "LongNumber",
+            "description": "",
+            "definitionKey": "ContactsID",
+            "isHidden": false,
+            "isIdentityValue": false,
+            "isNullable": false,
+            "isPrimaryKey": true,
+            "isReadOnly": false,
+            "isSystemDefined": true,
+            "isUpdateable": true,
+            "name": "Contacts ID"
+        },
+        {
+            "dataSourceID": 2,
+            "dataType": "Text",
+            "description": "",
+            "definitionKey": "First Name",
+            "isHidden": false,
+            "isIdentityValue": false,
+            "isNullable": true,
+            "isPrimaryKey": false,
+            "isReadOnly": false,
+            "isSystemDefined": false,
+            "isUpdateable": true,
+            "length": 50,
+            "storageFieldValueID": {
+                "type": "int32",
+                "value": "10089"
+            },
+            "name": "First Name"
+        },
+        {
+            "dataSourceID": 2,
+            "dataType": "Text",
+            "description": "",
+            "definitionKey": "Last Name",
+            "isHidden": false,
+            "isIdentityValue": false,
+            "isNullable": true,
+            "isPrimaryKey": false,
+            "isReadOnly": false,
+            "isSystemDefined": false,
+            "isUpdateable": true,
+            "length": 50,
+            "storageFieldValueID": {
+                "type": "int32",
+                "value": "10090"
+            },
+            "name": "Last Name"
+        },
+        {
+            "dataSourceID": 2,
+            "dataType": "Text",
+            "description": "",
+            "definitionKey": "Date Of Birth",
+            "isHidden": false,
+            "isIdentityValue": false,
+            "isNullable": true,
+            "isPrimaryKey": false,
+            "isReadOnly": false,
+            "isSystemDefined": false,
+            "isUpdateable": true,
+            "length": 50,
+            "storageFieldValueID": {
+                "type": "int32",
+                "value": "10091"
+            },
+            "name": "Date Of Birth"
+        },
+        {
+            "dataSourceID": 2,
+            "dataType": "Text",
+            "description": "",
+            "definitionKey": "Gender",
+            "isHidden": false,
+            "isIdentityValue": false,
+            "isNullable": true,
+            "isPrimaryKey": false,
+            "isReadOnly": false,
+            "isSystemDefined": false,
+            "isUpdateable": true,
+            "length": 50,
+            "storageFieldValueID": {
+                "type": "int32",
+                "value": "10164"
+            },
+            "name": "Gender"
+        }
+    ],
+    "applicationID": "b2ca1f50-3cc4-4fd7-a3a3-88bf09fb59fa",
+    "applicationKey": "com.exacttarget.email",
+    "attributeCount": 0,
+    "canAddValues": true,
+    "canChangeValues": true,
+    "canModify": false,
+    "canRemove": false,
+    "categoryID": 8298,
+    "createdBy": -1000,
+    "createDate": "2026-03-05T04:56:00",
+    "dataRetentionProperties": {
+        "isRowBasedRetention": false,
+        "isResetRetentionPeriodOnImport": false,
+        "isDeleteAtEndOfRetentionPeriod": false,
+        "periodUnitOfMeasure": 0
+    },
+    "localizedDescription": {},
+    "isCustomObjectBacked": false,
+    "isEvent": false,
+    "isHidden": false,
+    "isReadOnly": false,
+    "isRoot": false,
+    "isSendable": false,
+    "isShared": false,
+    "isSystemDefined": true,
+    "isTestaable": false,
+    "parentID": "00000000-0000-0000-0000-000000000000",
+    "relationshipCount": 1,
+    "storageLogicalType": "EnterpriseAttributes",
+    "storageName": "_EnterpriseAttribute",
+    "storageObjectIDs": [
+        "205014c9-b8f0-ec11-ba3c-f40343e7eeb8"
+    ],
+    "storageReferenceID": {
+        "type": "guid",
+        "value": "40fe695f-bfed-4187-addf-a645633381c7"
+    },
+    "setDefinitionKey": "EmailDemographics",
+    "name": "Email Demographics"
+}
